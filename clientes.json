@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "admin",
+    "email": "admin",
+    "fone": "fone",
+    "senha": "1234"
+  },
+  {
+    "id": 2,
+    "nome": "TESTE",
+    "email": "teste@email",
+    "fone": "84 99999",
+    "senha": "AAAAAAA11"
+  }
+]

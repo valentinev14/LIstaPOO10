@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "descricao": "lirvo1",
+    "preco": 10.1,
+    "estoque": 0,
+    "id_categoria": 1
+  }
+]
