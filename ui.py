@@ -45,7 +45,8 @@ class UI:
         nome = input("Informe o nome: ")
         email = input("Informe o e-mail: ")
         fone = input("Informe o fone: ")
-        Service.cliente_inserir(nome, email, fone)
+        senha = input("Informe a senha: ")
+        Service.cliente_inserir(nome, email, fone, senha)
     @staticmethod
     def cliente_listar():
         for c in Service.cliente_listar():
@@ -57,7 +58,8 @@ class UI:
         nome = input("Informe o novo nome: ")
         email = input("Informe o novo e-mail: ")
         fone = input("Informe o novo fone: ")
-        Service.cliente_atualizar(id, nome, email, fone)
+        senha = input("Informe a nova senha: ")
+        Service.cliente_atualizar(id, nome, email, fone, senha)
     @staticmethod
     def cliente_excluir():
         UI.cliente_listar()

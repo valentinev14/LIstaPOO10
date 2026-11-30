@@ -8,6 +8,10 @@ class VendaDAO:
     @classmethod
     def inserir(cls, obj: Venda):
         cls.abrir()
+        id = 0
+        if len(cls.objetos) != 0:
+            id = max(cls.objetos, key=lambda x: x.get_id()).get_id()
+        obj.set_id(id + 1)
         cls.objetos.append(obj)
         cls.salvar()
 
